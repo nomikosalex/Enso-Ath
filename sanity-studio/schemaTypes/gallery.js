@@ -1,0 +1,1 @@
+export default { name: 'gallery', title: 'Gallery', type: 'document', fields: [{ name: 'image', type: 'image', title: 'Image', options: { hotspot: true } }, { name: 'alt', type: 'string', title: 'Alt Text' }, { name: 'order', type: 'number', title: 'Order' }] }

@@ -1,0 +1,2099 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ensō Athens Martial Arts — Train. Focus. Evolve.</title>
+    <meta name="description"
+        content="Ensō Athens Martial Arts — A premium martial arts training space in the heart of Athens. Brazilian Jiu-Jitsu, Muay Thai, MMA and more." />
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                    colors: {
+                        charcoal: '#1a1a1a',
+                        offblack: '#111111',
+                        smoke: '#e5e5e5',
+                    },
+                },
+            },
+        }
+    </script>
+
+    <!-- Google Fonts — Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet" />
+
+    <style>
+        body {
+            font-family: 'Inter', system-ui, sans-serif;
+        }
+
+        .hamburger-line {
+            transition: transform 0.3s ease, opacity 0.3s ease;
+        }
+
+        .menu-open .hamburger-line:nth-child(1) {
+            transform: translateY(8px) rotate(45deg);
+        }
+
+        .menu-open .hamburger-line:nth-child(2) {
+            opacity: 0;
+        }
+
+        .menu-open .hamburger-line:nth-child(3) {
+            transform: translateY(-8px) rotate(-45deg);
+        }
+
+        .mobile-nav {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .mobile-nav.open {
+            max-height: 320px;
+        }
+
+        .fade-up {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.7s ease, transform 0.7s ease;
+        }
+
+        .fade-up.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .cta-glow {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta-glow::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: rgba(255, 255, 255, 0.08);
+            transform: translateX(-100%);
+            transition: transform 0.4s ease;
+        }
+
+        .cta-glow:hover::after {
+            transform: translateX(0);
+        }
+
+        @keyframes skeleton-pulse {
+
+            0%,
+            100% {
+                opacity: 0.4;
+            }
+
+            50% {
+                opacity: 0.12;
+            }
+        }
+
+        .skeleton {
+            background: currentColor;
+            opacity: 0.15;
+            animation: skeleton-pulse 1.5s ease-in-out infinite;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+
+<body class="bg-black text-white antialiased">
+
+    <!-- INFO BAR -->
+    <div id="info-bar" class="bg-offblack border-b border-white/10 text-xs md:text-sm text-gray-400">
+        <div class="max-w-7xl mx-auto px-4 py-2 flex flex-col md:flex-row items-center justify-between gap-2">
+            <div class="flex flex-col sm:flex-row items-center gap-2 sm:gap-6">
+                <span class="flex items-center gap-1.5">
+                    <svg class="w-3.5 h-3.5 text-white/60" fill="none" stroke="currentColor" stroke-width="2"
+                        viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z" />
+                    </svg>
+                    Thessalonikis 35, Athens 118 51
+                </span>
+                <span class="flex items-center gap-1.5">
+                    <svg class="w-3.5 h-3.5 text-white/60" fill="none" stroke="currentColor" stroke-width="2"
+                        viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 0 1-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z" />
+                    </svg>
+                    <a href="tel:+306971767652" class="hover:text-white transition-colors">+30 697 176 7652</a>
+                </span>
+            </div>
+            <div class="flex items-center gap-4">
+                <a href="https://instagram.com/enso_ath" target="_blank" rel="noopener" aria-label="Instagram"
+                    class="hover:text-white transition-colors">
+                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                        <path
+                            d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" />
+                    </svg>
+                </a>
+                <a href="https://www.facebook.com/profile.php?id=100081978456729" target="_blank" rel="noopener"
+                    aria-label="Facebook" class="hover:text-white transition-colors">
+                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                        <path
+                            d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                    </svg>
+                </a>
+                <a href="https://www.youtube.com/@EnsoATH" target="_blank" rel="noopener" aria-label="YouTube"
+                    class="hover:text-white transition-colors">
+                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                        <path
+                            d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+                    </svg>
+                </a>
+                <a href="https://www.tiktok.com/@ensoath" target="_blank" rel="noopener" aria-label="TikTok"
+                    class="hover:text-white transition-colors">
+                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                        <path
+                            d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- HEADER / NAVIGATION -->
+    <header id="header" class="sticky top-0 z-50 bg-black/90 backdrop-blur-lg border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 md:h-20">
+                <a href="#home"
+                    class="text-2xl md:text-3xl font-black tracking-tight hover:opacity-80 transition-opacity">Ensō</a>
+                <nav class="hidden md:flex items-center gap-10">
+                    <a href="#home"
+                        class="text-sm font-medium text-gray-300 hover:text-white transition-colors relative after:absolute after:bottom-[-4px] after:left-0 after:w-0 after:h-[2px] after:bg-white after:transition-all hover:after:w-full">Home</a>
+                    <a href="#schedule"
+                        class="text-sm font-medium text-gray-300 hover:text-white transition-colors relative after:absolute after:bottom-[-4px] after:left-0 after:w-0 after:h-[2px] after:bg-white after:transition-all hover:after:w-full">Schedule</a>
+                    <a href="#noticeboard"
+                        class="text-sm font-medium text-gray-300 hover:text-white transition-colors relative after:absolute after:bottom-[-4px] after:left-0 after:w-0 after:h-[2px] after:bg-white after:transition-all hover:after:w-full">Notice
+                        Board</a>
+                    <a href="#booking"
+                        class="text-sm font-medium text-gray-300 hover:text-white transition-colors relative after:absolute after:bottom-[-4px] after:left-0 after:w-0 after:h-[2px] after:bg-white after:transition-all hover:after:w-full">Gym
+                        Booking</a>
+                </nav>
+                <button id="menu-btn" class="md:hidden flex flex-col justify-center items-center w-10 h-10 gap-[6px]"
+                    aria-label="Toggle menu">
+                    <span class="hamburger-line block w-6 h-[2px] bg-white origin-center"></span>
+                    <span class="hamburger-line block w-6 h-[2px] bg-white origin-center"></span>
+                    <span class="hamburger-line block w-6 h-[2px] bg-white origin-center"></span>
+                </button>
+            </div>
+            <nav id="mobile-nav" class="mobile-nav md:hidden border-t border-white/5">
+                <div class="py-4 flex flex-col gap-4">
+                    <a href="#home"
+                        class="text-sm font-medium text-gray-300 hover:text-white transition-colors px-2 py-1">Home</a>
+                    <a href="#schedule"
+                        class="text-sm font-medium text-gray-300 hover:text-white transition-colors px-2 py-1">Schedule</a>
+                    <a href="#noticeboard"
+                        class="text-sm font-medium text-gray-300 hover:text-white transition-colors px-2 py-1">Notice
+                        Board</a>
+                    <a href="#booking"
+                        class="text-sm font-medium text-gray-300 hover:text-white transition-colors px-2 py-1">Gym
+                        Booking</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="relative min-h-[90vh] flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-br from-black via-charcoal to-black"></div>
+        <div class="absolute inset-0 opacity-[0.03]"
+            style="background-image: url('data:image/svg+xml,%3Csvg viewBox=%220 0 256 256%22 xmlns=%22http://www.w3.org/2000/svg%22%3E%3Cfilter id=%22noise%22%3E%3CfeTurbulence type=%22fractalNoise%22 baseFrequency=%220.9%22 numOctaves=%224%22 stitchTiles=%22stitch%22/%3E%3C/filter%3E%3Crect width=%22100%25%22 height=%22100%25%22 filter=%22url(%23noise)%22/%3E%3C/svg%3E');">
+        </div>
+        <div
+            class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] md:w-[700px] md:h-[700px] rounded-full border border-white/[0.04] pointer-events-none">
+        </div>
+        <div
+            class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[300px] h-[300px] md:w-[480px] md:h-[480px] rounded-full border border-white/[0.06] pointer-events-none">
+        </div>
+        <div class="relative z-10 max-w-4xl mx-auto px-4 text-center">
+            <p class="text-xs md:text-sm font-semibold tracking-[0.3em] uppercase text-gray-500 mb-6 fade-up">Athens,
+                Greece</p>
+            <h1
+                class="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-black leading-[0.95] tracking-tight mb-6 fade-up">
+                Ensō Athens<br /><span class="text-gray-400">Martial Arts</span>
+            </h1>
+            <p class="text-lg md:text-xl text-gray-400 font-light tracking-wide mb-10 fade-up">Train. Focus. Evolve.</p>
+            <a href="#booking"
+                class="cta-glow inline-block bg-white text-black font-bold text-sm md:text-base px-8 py-4 rounded-none hover:bg-gray-200 transition-colors tracking-wider uppercase fade-up">
+                Book Training Space
+            </a>
+        </div>
+        <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-gray-600">
+            <span class="text-[10px] tracking-[0.2em] uppercase">Scroll</span>
+            <div class="w-px h-8 bg-gradient-to-b from-gray-600 to-transparent animate-pulse"></div>
+        </div>
+    </section>
+
+    <!-- SCHEDULE SECTION -->
+    <section id="schedule" class="bg-white text-black">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-28">
+            <div class="text-center mb-16 fade-up">
+                <p class="text-xs font-semibold tracking-[0.3em] uppercase text-gray-400 mb-3">Weekly</p>
+                <h2 class="text-4xl md:text-5xl font-black tracking-tight">Schedule</h2>
+                <div class="w-12 h-[2px] bg-black mx-auto mt-6"></div>
+            </div>
+            <div id="schedule-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 fade-up">
+                <div class="border border-gray-200 p-6">
+                    <div class="skeleton h-5 w-24 mb-6"></div>
+                    <div class="space-y-3">
+                        <div class="skeleton h-4 w-full"></div>
+                        <div class="skeleton h-4 w-full"></div>
+                        <div class="skeleton h-4 w-3/4"></div>
+                    </div>
+                </div>
+                <div class="border border-gray-200 p-6">
+                    <div class="skeleton h-5 w-24 mb-6"></div>
+                    <div class="space-y-3">
+                        <div class="skeleton h-4 w-full"></div>
+                        <div class="skeleton h-4 w-full"></div>
+                        <div class="skeleton h-4 w-3/4"></div>
+                    </div>
+                </div>
+                <div class="border border-gray-200 p-6">
+                    <div class="skeleton h-5 w-24 mb-6"></div>
+                    <div class="space-y-3">
+                        <div class="skeleton h-4 w-full"></div>
+                        <div class="skeleton h-4 w-full"></div>
+                        <div class="skeleton h-4 w-3/4"></div>
+                    </div>
+                </div>
+                <div class="border border-gray-200 p-6">
+                    <div class="skeleton h-5 w-24 mb-6"></div>
+                    <div class="space-y-3">
+                        <div class="skeleton h-4 w-full"></div>
+                        <div class="skeleton h-4 w-full"></div>
+                        <div class="skeleton h-4 w-3/4"></div>
+                    </div>
+                </div>
+                <div class="border border-gray-200 p-6">
+                    <div class="skeleton h-5 w-24 mb-6"></div>
+                    <div class="space-y-3">
+                        <div class="skeleton h-4 w-full"></div>
+                        <div class="skeleton h-4 w-full"></div>
+                        <div class="skeleton h-4 w-3/4"></div>
+                    </div>
+                </div>
+                <div class="border border-gray-200 p-6">
+                    <div class="skeleton h-5 w-24 mb-6"></div>
+                    <div class="space-y-3">
+                        <div class="skeleton h-4 w-full"></div>
+                        <div class="skeleton h-4 w-full"></div>
+                        <div class="skeleton h-4 w-3/4"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NOTICE BOARD SECTION -->
+    <section id="noticeboard" class="bg-offblack text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-28">
+            <div class="text-center mb-16 fade-up">
+                <p class="text-xs font-semibold tracking-[0.3em] uppercase text-gray-500 mb-3">Updates</p>
+                <h2 class="text-4xl md:text-5xl font-black tracking-tight">Notice Board</h2>
+                <div class="w-12 h-[2px] bg-white mx-auto mt-6"></div>
+            </div>
+            <div id="noticeboard-grid" class="grid grid-cols-1 md:grid-cols-3 gap-0 fade-up">
+                <div class="bg-black p-8 md:p-10 border border-white/5">
+                    <div class="skeleton text-white h-3 w-20 mb-5"></div>
+                    <div class="skeleton text-white h-6 w-48 mb-3"></div>
+                    <div class="space-y-2">
+                        <div class="skeleton text-white h-4 w-full"></div>
+                        <div class="skeleton text-white h-4 w-3/4"></div>
+                    </div>
+                </div>
+                <div class="bg-white p-8 md:p-10 border border-gray-200">
+                    <div class="skeleton text-black h-3 w-20 mb-5"></div>
+                    <div class="skeleton text-black h-6 w-48 mb-3"></div>
+                    <div class="space-y-2">
+                        <div class="skeleton text-black h-4 w-full"></div>
+                        <div class="skeleton text-black h-4 w-3/4"></div>
+                    </div>
+                </div>
+                <div class="bg-black p-8 md:p-10 border border-white/5">
+                    <div class="skeleton text-white h-3 w-20 mb-5"></div>
+                    <div class="skeleton text-white h-6 w-48 mb-3"></div>
+                    <div class="space-y-2">
+                        <div class="skeleton text-white h-4 w-full"></div>
+                        <div class="skeleton text-white h-4 w-3/4"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GYM BOOKING SECTION -->
+    <section id="booking" class="bg-white text-black">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-28">
+            <div class="text-center mb-16 fade-up">
+                <p class="text-xs font-semibold tracking-[0.3em] uppercase text-gray-400 mb-3">Reserve</p>
+                <h2 class="text-4xl md:text-5xl font-black tracking-tight">Book Your Training Space</h2>
+                <div class="w-12 h-[2px] bg-black mx-auto mt-6"></div>
+                <p class="text-gray-500 leading-relaxed mt-6 max-w-2xl mx-auto">
+                    Whether you need the mats for personal drilling, a private session, or team training — pick a date
+                    and time below.
+                </p>
+            </div>
+
+            <!-- Booking Container Side-by-Side -->
+            <div class="flex flex-col md:flex-row gap-8 lg:gap-16 fade-up mb-16">
+                <!-- Step 1: Calendar Widget -->
+                <div class="w-full md:w-[45%] shrink-0">
+                    <p class="text-xs font-semibold tracking-[0.2em] uppercase text-gray-400 mb-4">Select Date</p>
+                    <div id="booking-calendar-container" class="w-full">
+                        <div class="skeleton w-full h-[320px] !rounded-none"></div>
+                    </div>
+                </div>
+
+                <!-- Step 2: Time Slots & CTA -->
+                <div class="w-full md:w-[55%] flex flex-col hide" id="booking-slots-sidebar">
+                    <div id="booking-slots-wrapper" class="hidden mb-12">
+                        <p class="text-xs font-semibold tracking-[0.2em] uppercase text-gray-400 mb-4">Select Time</p>
+                        <div id="booking-slots" class="grid grid-cols-2 lg:grid-cols-3 gap-3"></div>
+                    </div>
+
+                    <!-- Step 3: Book Now button -->
+                    <div id="booking-cta-wrapper" class="hidden mt-auto pt-4 md:text-left text-center">
+                        <button id="booking-cta"
+                            class="cta-glow inline-block bg-black text-white font-bold text-sm md:text-base px-12 py-4 hover:bg-charcoal transition-colors tracking-wider uppercase w-full sm:w-auto">
+                            Book Now
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Legend -->
+            <div class="flex items-center justify-center gap-6 mt-10 text-xs text-gray-400 fade-up">
+                <span class="flex items-center gap-2"><span
+                        class="w-3 h-3 border border-gray-300 bg-white inline-block"></span> Available</span>
+                <span class="flex items-center gap-2"><span class="w-3 h-3 bg-black inline-block"></span>
+                    Selected</span>
+                <span class="flex items-center gap-2"><span class="w-3 h-3 bg-gray-200 inline-block"></span>
+                    Booked</span>
+            </div>
+
+            <!-- Google Maps -->
+            <div class="mt-16 fade-up">
+                <p class="text-xs font-semibold tracking-[0.2em] uppercase text-gray-400 mb-4">Find Us</p>
+                <div
+                    class="w-full h-[400px] grayscale hover:grayscale-0 transition-all duration-700 overflow-hidden border border-gray-200">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3145.8!2d23.7136!3d37.9644!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14a1bd1f40c0b6e7%3A0x0!2sThessalonikis+35%2C+Athens+118+51!5e0!3m2!1sen!2sgr!4v1700000000000!5m2!1sen!2sgr"
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade" title="Ensō Athens location"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BOOKING MODAL -->
+    <div id="booking-modal" class="fixed inset-0 z-[100] flex items-center justify-center hidden"
+        style="background:rgba(0,0,0,0.75); backdrop-filter:blur(4px);">
+        <div class="bg-white text-black w-full max-w-md mx-4 p-8 md:p-10 relative" id="modal-content">
+            <button id="modal-close"
+                class="absolute top-4 right-4 w-8 h-8 flex items-center justify-center text-gray-400 hover:text-black transition-colors"
+                aria-label="Close modal">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
+                </svg>
+            </button>
+            <div id="modal-form-state">
+                <p class="text-xs font-semibold tracking-[0.2em] uppercase text-gray-400 mb-1">Confirm Booking</p>
+                <p id="modal-summary" class="text-sm text-gray-500 mb-8"></p>
+                <div class="space-y-5">
+                    <div>
+                        <label for="booking-name"
+                            class="block text-xs font-semibold tracking-[0.15em] uppercase text-gray-400 mb-2">Full
+                            Name</label>
+                        <input type="text" id="booking-name" required
+                            class="w-full bg-gray-50 border border-gray-200 px-4 py-3 text-sm text-black placeholder-gray-400 focus:outline-none focus:border-black transition-colors"
+                            placeholder="Your name" />
+                    </div>
+                    <div>
+                        <label for="booking-phone"
+                            class="block text-xs font-semibold tracking-[0.15em] uppercase text-gray-400 mb-2">Phone
+                            Number</label>
+                        <input type="tel" id="booking-phone" required
+                            class="w-full bg-gray-50 border border-gray-200 px-4 py-3 text-sm text-black placeholder-gray-400 focus:outline-none focus:border-black transition-colors"
+                            placeholder="+30 ..." />
+                    </div>
+                </div>
+                <button id="modal-confirm"
+                    class="cta-glow w-full bg-black text-white font-bold text-sm px-8 py-4 mt-8 hover:bg-charcoal transition-colors tracking-wider uppercase">
+                    Confirm Booking
+                </button>
+                <button id="modal-cancel"
+                    class="w-full text-center text-xs font-semibold tracking-[0.15em] uppercase text-gray-400 hover:text-black transition-colors mt-4 py-2">
+                    Cancel
+                </button>
+            </div>
+            <div id="modal-success-state" class="hidden text-center py-8">
+                <div class="w-16 h-16 mx-auto mb-6 rounded-full bg-black flex items-center justify-center">
+                    <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" stroke-width="2.5"
+                        viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5" />
+                    </svg>
+                </div>
+                <p class="text-2xl font-black tracking-tight mb-2">Booking Confirmed!</p>
+                <p id="modal-success-detail" class="text-sm text-gray-500"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- GALLERY SECTION -->
+    <section class="bg-offblack">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-28">
+            <div class="text-center mb-16 fade-up">
+                <p class="text-xs font-semibold tracking-[0.3em] uppercase text-gray-500 mb-3">Inside</p>
+                <h2 class="text-4xl md:text-5xl font-black tracking-tight text-white">Gallery</h2>
+                <div class="w-12 h-[2px] bg-white mx-auto mt-6"></div>
+            </div>
+            <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 fade-up">
+                <div class="overflow-hidden aspect-[4/3]">
+                    <div class="skeleton text-white w-full h-full !rounded-none"></div>
+                </div>
+                <div class="overflow-hidden aspect-[4/3]">
+                    <div class="skeleton text-white w-full h-full !rounded-none"></div>
+                </div>
+                <div class="overflow-hidden aspect-[4/3]">
+                    <div class="skeleton text-white w-full h-full !rounded-none"></div>
+                </div>
+                <div class="overflow-hidden aspect-[4/3]">
+                    <div class="skeleton text-white w-full h-full !rounded-none"></div>
+                </div>
+                <div class="overflow-hidden aspect-[4/3]">
+                    <div class="skeleton text-white w-full h-full !rounded-none"></div>
+                </div>
+                <div class="overflow-hidden aspect-[4/3]">
+                    <div class="skeleton text-white w-full h-full !rounded-none"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-black border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-20">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-10 mb-12">
+                <div class="text-center md:text-left">
+                    <p class="text-3xl font-black tracking-tight mb-1">Ensō</p>
+                    <p class="text-xs text-gray-600 tracking-[0.15em] uppercase">Athens Martial Arts</p>
+                </div>
+                <nav
+                    class="flex flex-wrap justify-center gap-6 text-xs font-medium tracking-[0.1em] uppercase text-gray-500">
+                    <a href="#home" class="hover:text-white transition-colors">Home</a>
+                    <a href="#schedule" class="hover:text-white transition-colors">Schedule</a>
+                    <a href="#noticeboard" class="hover:text-white transition-colors">Notice Board</a>
+                    <a href="#booking" class="hover:text-white transition-colors">Gym Booking</a>
+                </nav>
+                <div class="flex items-center gap-5">
+                    <a href="https://instagram.com/enso_ath" target="_blank" rel="noopener" aria-label="Instagram"
+                        class="text-gray-600 hover:text-white transition-colors"><svg class="w-5 h-5"
+                            fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" />
+                        </svg></a>
+                    <a href="https://www.facebook.com/profile.php?id=100081978456729" target="_blank" rel="noopener"
+                        aria-label="Facebook" class="text-gray-600 hover:text-white transition-colors"><svg
+                            class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                        </svg></a>
+                    <a href="https://www.youtube.com/@EnsoATH" target="_blank" rel="noopener" aria-label="YouTube"
+                        class="text-gray-600 hover:text-white transition-colors"><svg class="w-5 h-5"
+                            fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+                        </svg></a>
+                    <a href="https://www.tiktok.com/@ensoath" target="_blank" rel="noopener" aria-label="TikTok"
+                        class="text-gray-600 hover:text-white transition-colors"><svg class="w-5 h-5"
+                            fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z" />
+                        </svg></a>
+                </div>
+            </div>
+            <div class="w-full h-px bg-white/10 mb-8"></div>
+            <p class="text-xs text-gray-600 text-center">&copy; 2025 Ensō Athens Martial Arts. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- ═══════════════════════════════════════════════
+         SCRIPTS
+    ═══════════════════════════════════════════════ -->
+    <script>
+        // Mobile menu toggle
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileNav = document.getElementById('mobile-nav');
+        menuBtn.addEventListener('click', () => {
+            menuBtn.classList.toggle('menu-open');
+            mobileNav.classList.toggle('open');
+        });
+        mobileNav.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                menuBtn.classList.remove('menu-open');
+                mobileNav.classList.remove('open');
+            });
+        });
+
+        // Scroll fade-in
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); });
+        }, { threshold: 0.15 });
+        document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+        // Active nav highlight
+        const sections = document.querySelectorAll('section[id]');
+        const navLinks = document.querySelectorAll('header nav a');
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => { if (scrollY >= section.offsetTop - 100) current = section.getAttribute('id'); });
+            navLinks.forEach(link => {
+                link.classList.remove('text-white'); link.classList.add('text-gray-300');
+                if (link.getAttribute('href') === '#' + current) { link.classList.add('text-white'); link.classList.remove('text-gray-300'); }
+            });
+        });
+    </script>
+
+    <!-- ═══════════════════════════════════════════════
+         BOOKING SYSTEM
+    ═══════════════════════════════════════════════ -->
+    <script>
+        (function () {
+            const DAY_NAMES = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+            const SHORT_DAY_NAMES = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+            const MONTH_NAMES = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+            const LS_KEY = 'enso_bookings';
+
+            let selectedDate = null;
+            let selectedSlot = null;
+
+            const datesContainer = document.getElementById('booking-dates');
+            const slotsWrapper = document.getElementById('booking-slots-wrapper');
+            const slotsContainer = document.getElementById('booking-slots');
+            const ctaWrapper = document.getElementById('booking-cta-wrapper');
+            const ctaBtn = document.getElementById('booking-cta');
+            const modal = document.getElementById('booking-modal');
+            const modalFormState = document.getElementById('modal-form-state');
+            const modalSuccess = document.getElementById('modal-success-state');
+            const modalSummary = document.getElementById('modal-summary');
+            const modalDetail = document.getElementById('modal-success-detail');
+            const nameInput = document.getElementById('booking-name');
+            const phoneInput = document.getElementById('booking-phone');
+
+            const FULL_DAY_NAMES = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+
+            let availableSlotsCache = { overrides: {}, recurring: {} };
+            let currentCalendarMonth = new Date();
+            currentCalendarMonth.setDate(1);
+
+            function getBookings() { try { return JSON.parse(localStorage.getItem(LS_KEY)) || {}; } catch { return {}; } }
+            function saveBooking(dateKey, slot) {
+                const b = getBookings();
+                if (!b[dateKey]) b[dateKey] = [];
+                if (!b[dateKey].includes(slot)) b[dateKey].push(slot);
+                localStorage.setItem(LS_KEY, JSON.stringify(b));
+            }
+            function isBooked(dateKey, slot) {
+                const b = getBookings();
+                return b[dateKey] && b[dateKey].includes(slot);
+            }
+
+            function localIsoDateString(dateObj) {
+                const y = dateObj.getFullYear();
+                const m = String(dateObj.getMonth() + 1).padStart(2, '0');
+                const d = String(dateObj.getDate()).padStart(2, '0');
+                return `${y}-${m}-${d}`;
+            }
+
+            async function initCalendar() {
+                const sanity = window.__sanityReadClient;
+                if (!sanity) { setTimeout(initCalendar, 50); return; }
+
+                try {
+                    const today = new Date();
+                    const todayStr = localIsoDateString(today);
+
+                    const threeMonths = new Date(today);
+                    threeMonths.setMonth(today.getMonth() + 3);
+                    const maxStr = localIsoDateString(threeMonths);
+
+                    // Fetch recurring
+                    const recurringRes = await sanity.fetch(`*[_type == "availability"]{ dayOfWeek, slots }`);
+                    recurringRes.forEach(r => { availableSlotsCache.recurring[r.dayOfWeek] = r.slots || []; });
+
+                    // Fetch overrides
+                    const overrideRes = await sanity.fetch(`*[_type == "availability_override" && date >= $todayStr && date <= $maxStr]{ date, slots }`, { todayStr, maxStr });
+                    overrideRes.forEach(o => { availableSlotsCache.overrides[o.date] = o.slots || []; });
+
+                    renderCalendar(currentCalendarMonth);
+                } catch (err) {
+                    console.error("Failed to load availability", err);
+                    document.getElementById('booking-calendar-container').innerHTML = '<div class="text-red-500 py-8 text-center text-sm border border-gray-200">Failed to load calendar.</div>';
+                }
+            }
+
+            function getAvailableSlots(dateKey, fullDayName) {
+                if (availableSlotsCache.overrides[dateKey] !== undefined) {
+                    return availableSlotsCache.overrides[dateKey];
+                }
+                return availableSlotsCache.recurring[fullDayName] || [];
+            }
+
+            function renderCalendar(baseDate) {
+                const container = document.getElementById('booking-calendar-container');
+                const year = baseDate.getFullYear();
+                const month = baseDate.getMonth();
+                const monthName = new Intl.DateTimeFormat('en-US', { month: 'long' }).format(baseDate);
+
+                const today = new Date();
+                today.setHours(0, 0, 0, 0);
+
+                let html = `
+                <div class="border border-gray-200">
+                    <div class="flex items-center justify-between border-b border-gray-200 px-4 py-3 bg-gray-50">
+                        <button id="cal-prev" class="text-gray-400 hover:text-black transition-colors px-3 py-1 font-bold">←</button>
+                        <span class="text-sm font-bold tracking-widest uppercase text-black">${monthName} ${year}</span>
+                        <button id="cal-next" class="text-gray-400 hover:text-black transition-colors px-3 py-1 font-bold">→</button>
+                    </div>
+                    <div class="grid grid-cols-7 text-center border-b border-gray-200 bg-white">
+                        ${SHORT_DAY_NAMES.map(d => `<div class="py-2 text-[10px] font-semibold tracking-[0.1em] uppercase text-gray-400">${d}</div>`).join('')}
+                    </div>
+                    <div class="grid grid-cols-7 text-center bg-white">
+                `;
+
+                const firstDay = new Date(year, month, 1).getDay();
+                const daysInMonth = new Date(year, month + 1, 0).getDate();
+
+                // Pad empty slots before first day
+                for (let i = 0; i < firstDay; i++) {
+                    html += `<div class="py-3 border-b border-r border-gray-50 bg-gray-50/50 text-transparent select-none">x</div>`;
+                }
+
+                for (let d = 1; d <= daysInMonth; d++) {
+                    const cellDate = new Date(year, month, d);
+                    const dateKey = localIsoDateString(cellDate);
+                    const dayName = FULL_DAY_NAMES[cellDate.getDay()];
+
+                    const isSaturday = cellDate.getDay() === 6;
+                    const borderClasses = `border-b ${isSaturday ? '' : 'border-r'} border-gray-100`;
+
+                    if (cellDate < today) {
+                        html += `<div class="py-3 ${borderClasses} bg-gray-50 text-gray-300 text-sm font-medium cursor-not-allowed hidden-block opacity-60">${d}</div>`;
+                    } else {
+                        const slots = getAvailableSlots(dateKey, dayName);
+                        if (slots.length === 0) {
+                            html += `<div class="py-3 ${borderClasses} bg-gray-50 text-gray-300 text-sm font-medium cursor-not-allowed opacity-60">${d}</div>`;
+                        } else {
+                            const isSelected = selectedDate === dateKey;
+                            const stateClasses = isSelected
+                                ? 'bg-black text-white cursor-default'
+                                : 'bg-white text-black hover:bg-gray-100 cursor-pointer transition-colors';
+
+                            html += `<div class="py-3 ${borderClasses} text-sm font-medium ${stateClasses} cal-day" data-date="${dateKey}" data-day="${dayName}">${d}</div>`;
+                        }
+                    }
+                }
+
+                // pad empty slots after
+                const totalCells = firstDay + daysInMonth;
+                const remaining = (7 - (totalCells % 7)) % 7;
+                for (let i = 0; i < remaining; i++) {
+                    const isSaturday = i === remaining - 1;
+                    const borderClasses = `border-b ${isSaturday ? '' : 'border-r'} border-gray-50 bg-gray-50/50 text-transparent select-none`;
+                    html += `<div class="py-3 ${borderClasses}">x</div>`;
+                }
+
+                html += `</div></div>`;
+                container.innerHTML = html;
+
+                document.getElementById('cal-prev').addEventListener('click', () => {
+                    currentCalendarMonth.setMonth(currentCalendarMonth.getMonth() - 1);
+                    renderCalendar(currentCalendarMonth);
+                });
+                document.getElementById('cal-next').addEventListener('click', () => {
+                    currentCalendarMonth.setMonth(currentCalendarMonth.getMonth() + 1);
+                    renderCalendar(currentCalendarMonth);
+                });
+
+                document.querySelectorAll('.cal-day').forEach(el => {
+                    el.addEventListener('click', () => selectDate(el.dataset.date, el.dataset.day));
+                });
+            }
+
+            async function selectDate(dateKey, dayName, forceRefresh = false) {
+                if (selectedDate === dateKey && !forceRefresh) return;
+                selectedDate = dateKey;
+                selectedSlot = null;
+                ctaWrapper.classList.add('hidden');
+
+                // re-render to update selected classes natively
+                renderCalendar(currentCalendarMonth);
+
+                slotsWrapper.classList.remove('hidden');
+                slotsWrapper.classList.add('visible');
+
+                // Show literal "Loading..." in the container before fetching
+                slotsContainer.innerHTML = '<div class="col-span-full py-8 text-center text-sm text-gray-400">Loading availability...</div>';
+
+                try {
+                    const sanityReadClient = window.__sanityReadClient;
+                    if (!sanityReadClient) throw new Error('Sanity readClient not exposed to window');
+
+                    const d = new Date(dateKey + 'T00:00:00');
+                    const fullDayName = FULL_DAY_NAMES[d.getDay()];
+
+                    let data = await sanityReadClient.fetch(`*[_type == "availability_override" && date == $dateKey][0]{ slots }`, { dateKey });
+                    if (!data) {
+                        data = await sanityReadClient.fetch(`*[_type == "availability" && dayOfWeek == $fullDayName][0]{ slots }`, { fullDayName });
+                    }
+                    const slotsToRender = data?.slots || [];
+
+                    const bookings = await sanityReadClient.fetch(`*[_type == "booking" && date == $dateKey]{ timeslot }`, { dateKey });
+                    const sanityBookedSlots = bookings.map(b => b.timeslot);
+
+                    renderSlots(dateKey, slotsToRender, sanityBookedSlots);
+                } catch (err) {
+                    slotsContainer.innerHTML = `<div class="col-span-full py-8 text-center text-sm text-red-500">Could not load availability.</div>`;
+                    console.error('Error fetching availability:', err);
+                }
+            }
+
+            function renderSlots(dateKey, slotsArray, sanityBookedSlots = []) {
+                slotsContainer.innerHTML = '';
+
+                if (!slotsArray || slotsArray.length === 0) {
+                    slotsContainer.innerHTML = '<div class="col-span-full py-8 text-center text-sm text-gray-400">No availability for this day</div>';
+                    return;
+                }
+
+                // sort dynamically loaded slots
+                slotsArray.sort();
+
+                slotsArray.forEach(slot => {
+                    const localBooked = isBooked(dateKey, slot);
+                    const saneBooked = sanityBookedSlots.includes(slot);
+                    const booked = localBooked || saneBooked;
+                    const btn = document.createElement('button');
+                    if (booked) {
+                        btn.className = 'py-4 px-3 bg-gray-100 text-gray-400 border border-gray-100 text-sm font-medium cursor-not-allowed line-through';
+                        btn.disabled = true;
+                    } else {
+                        btn.className = 'py-4 px-3 bg-white text-black border border-gray-200 text-sm font-medium cursor-pointer transition-all duration-200 hover:border-black';
+                        btn.addEventListener('click', () => selectSlot(slot, btn));
+                    }
+                    btn.textContent = slot;
+                    slotsContainer.appendChild(btn);
+                });
+            }
+
+            function selectSlot(slot, btn) {
+                selectedSlot = slot;
+                slotsContainer.querySelectorAll('button:not([disabled])').forEach(b => {
+                    b.classList.remove('bg-black', 'text-white', 'border-black');
+                    b.classList.add('bg-white', 'text-black', 'border-gray-200');
+                });
+                btn.classList.add('bg-black', 'text-white', 'border-black');
+                btn.classList.remove('bg-white', 'text-black', 'border-gray-200');
+                ctaWrapper.classList.remove('hidden');
+                ctaWrapper.classList.add('visible');
+            }
+
+            function formatDateDisplay(dateKey) {
+                const d = new Date(dateKey + 'T00:00:00');
+                return `${SHORT_DAY_NAMES[d.getDay()]}, ${d.getDate()} ${MONTH_NAMES[d.getMonth()]}`;
+            }
+
+            function openModal() {
+                if (!selectedDate || !selectedSlot) return;
+                modalSummary.textContent = `${formatDateDisplay(selectedDate)} · ${selectedSlot}`;
+                nameInput.value = ''; phoneInput.value = '';
+                modalFormState.classList.remove('hidden');
+                modalSuccess.classList.add('hidden');
+                modal.classList.remove('hidden');
+                document.body.style.overflow = 'hidden';
+                nameInput.focus();
+            }
+
+            function closeModal() { modal.classList.add('hidden'); document.body.style.overflow = ''; }
+
+            async function confirmBooking() {
+                const name = nameInput.value.trim();
+                const phone = phoneInput.value.trim();
+                if (!name || !phone) {
+                    [nameInput, phoneInput].forEach(input => {
+                        if (!input.value.trim()) {
+                            input.classList.add('ring-1', 'ring-black');
+                            setTimeout(() => input.classList.remove('ring-1', 'ring-black'), 800);
+                        }
+                    });
+                    return;
+                }
+
+                // Disable button to prevent double-submit
+                const confirmBtn = document.getElementById('modal-confirm');
+                confirmBtn.disabled = true;
+                confirmBtn.textContent = 'Saving…';
+
+                // Save to localStorage immediately (offline fallback)
+                saveBooking(selectedDate, selectedSlot);
+
+                // ✅ FIX: Push to Sanity — wait for writeClient to be ready
+                try {
+                    const writeClient = await window.__sanityWriteClientReady;
+                    if (writeClient) {
+                        await writeClient.create({
+                            _type: 'booking',  // ← singular, matches your schema
+                            name: name,
+                            phone: phone,
+                            date: selectedDate,
+                            timeslot: selectedSlot,
+                            _createdAt: new Date().toISOString()
+                        });
+                    }
+                } catch (err) {
+                    console.warn('Sanity booking mutation failed (non-blocking):', err);
+                    // Non-blocking — booking still saved in localStorage
+                }
+
+                // Show success
+                modalFormState.classList.add('hidden');
+                modalSuccess.classList.remove('hidden');
+                modalDetail.textContent = `${formatDateDisplay(selectedDate)} · ${selectedSlot}`;
+
+                selectDate(selectedDate, null, true);
+                selectedSlot = null;
+                ctaWrapper.classList.add('hidden');
+
+                setTimeout(closeModal, 2000);
+            }
+
+            ctaBtn.addEventListener('click', openModal);
+            document.getElementById('modal-close').addEventListener('click', closeModal);
+            document.getElementById('modal-cancel').addEventListener('click', closeModal);
+            document.getElementById('modal-confirm').addEventListener('click', confirmBooking);
+            modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
+
+            initCalendar();
+        })();
+    </script>
+
+    <!-- ═══════════════════════════════════════════════
+         SANITY CMS — Data Layer
+         ✅ FIX SUMMARY:
+         1. announcements query: _type == "announcement" (singular)
+         2. gallery: uses imageUrlBuilder for proper CDN URLs
+         3. writeClient exposed via Promise so booking script
+            can await it safely (race-condition fix)
+         4. schedule: added fallback for missing dayIndex field
+    ═══════════════════════════════════════════════ -->
+    <script type="module">
+        import { createClient } from 'https://esm.sh/@sanity/client';
+        import imageUrlBuilder from 'https://esm.sh/@sanity/image-url';
+
+        // ══════════════════════════════
+        // CONFIG — replace if needed
+        // ══════════════════════════════
+        const SANITY_PROJECT_ID = '3u4ekigc';
+        const SANITY_DATASET = 'production';
+        const SANITY_READ_TOKEN = 'skHuHalEzhttvkOfapEe4pI0YpvpU5Cly5z1W9wNcyrIepW9J32xId6AaQaGUMCDco0JzglMlQB0RtluZztk7A1nyVmFXAJutVQ48FHZl2Ap4TvIcDnobMvCioMzBC5bLWHyJ9vStL9JyFOX8AlLUv3ErXM2qt56CLzQPyuacNJ8wICUzYO9';
+        const SANITY_WRITE_TOKEN = 'skSx3hoBwWGqApHwG6t2FAkj77ui62D8xtF9qI6q6UgForUdupYmvHXKuHgYgJXPDqwXXTXqR9VjPB72YkzW0jQatmDO0F3M4Z5xSmQykV5Nn9ONXB1VqbBCqMKbXxsQ097zDPZh1hF22Ui2MoyKd5315rhiZvigJ699Nfg4qDwoD0Gw9iY0';
+        // ⚠️ Move SANITY_WRITE_TOKEN to a serverless function before production deploy
+
+        // ══════════════════════════════
+        // CLIENTS
+        // ══════════════════════════════
+        const readClient = createClient({
+            projectId: SANITY_PROJECT_ID,
+            dataset: SANITY_DATASET,
+            token: SANITY_READ_TOKEN,
+            useCdn: true,
+            apiVersion: '2024-01-01',
+        });
+
+        const writeClient = createClient({
+            projectId: SANITY_PROJECT_ID,
+            dataset: SANITY_DATASET,
+            token: SANITY_WRITE_TOKEN,
+            useCdn: false,
+            apiVersion: '2024-01-01',
+        });
+
+        // ✅ FIX 3: Expose writeClient via a resolved Promise
+        // Booking script does: const wc = await window.__sanityWriteClientReady
+        window.__sanityReadClient = readClient;
+        window.__sanityWriteClientReady = Promise.resolve(writeClient);
+        window.adminWriteClient = writeClient;
+
+        // ✅ Image URL builder for Gallery
+        const builder = imageUrlBuilder(readClient);
+        window.adminBuilder = builder;
+        function urlFor(source) { return builder.image(source); }
+
+        // ══════════════════════════════
+        // HELPERS
+        // ══════════════════════════════
+        const TIMEOUT_MS = 8000;
+        function withTimeout(promise) {
+            return Promise.race([
+                promise,
+                new Promise((_, reject) => setTimeout(() => reject(new Error('timeout')), TIMEOUT_MS))
+            ]);
+        }
+        function showError(container, isDark = false) {
+            const color = isDark ? 'text-gray-600' : 'text-gray-400';
+            container.innerHTML = `<p class="text-center ${color} text-sm py-8 col-span-full">Unable to load — please try again later.</p>`;
+        }
+        const DAY_ORDER = { Monday: 0, Tuesday: 1, Wednesday: 2, Thursday: 3, Friday: 4, Saturday: 5, Sunday: 6 };
+
+        // ══════════════════════════════
+        // SCHEDULE
+        // ══════════════════════════════
+        async function loadSchedule() {
+            const grid = document.getElementById('schedule-grid');
+            try {
+                // ✅ FIX 4: order by dayIndex if present, fallback graceful
+                const data = await withTimeout(
+                    readClient.fetch(`*[_type == "schedule"] | order(dayIndex asc, start_time asc) { day, class_name, start_time, end_time }`)
+                );
+                if (!data || data.length === 0) { showError(grid); return; }
+
+                const grouped = {};
+                data.forEach(item => {
+                    if (!grouped[item.day]) grouped[item.day] = [];
+                    grouped[item.day].push(item);
+                });
+                const sortedDays = Object.keys(grouped).sort((a, b) => (DAY_ORDER[a] ?? 99) - (DAY_ORDER[b] ?? 99));
+
+                grid.innerHTML = sortedDays.map(day => `
+                    <div class="group border border-gray-200 p-6 hover:bg-black hover:text-white transition-all duration-300">
+                        <h3 class="text-lg font-black tracking-tight mb-4 pb-3 border-b border-gray-200 group-hover:border-white/20">${day}</h3>
+                        <ul class="space-y-3 text-sm">
+                            ${grouped[day].map(cls => `
+                                <li class="flex justify-between items-baseline gap-4">
+                                    <span class="text-gray-500 group-hover:text-gray-400 font-medium tabular-nums shrink-0">${cls.start_time} – ${cls.end_time}</span>
+                                    <span class="font-semibold text-right">${cls.class_name}</span>
+                                </li>`).join('')}
+                        </ul>
+                    </div>`).join('');
+            } catch (err) {
+                console.warn('Schedule fetch failed:', err);
+                showError(grid);
+            }
+        }
+
+        // ══════════════════════════════
+        // ANNOUNCEMENTS
+        // ✅ FIX 1: _type == "announcement" (singular)
+        // ══════════════════════════════
+        async function loadAnnouncements() {
+            const grid = document.getElementById('noticeboard-grid');
+            try {
+                const data = await withTimeout(
+                    readClient.fetch(`*[_type == "announcement"] | order(date desc)[0..2] { title, description, date }`)
+                    //                          ↑ FIXED: was "announcements" (plural)
+                );
+                if (!data || data.length === 0) { showError(grid, true); return; }
+
+                const arrow = `<svg class="w-3.5 h-3.5 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"/></svg>`;
+
+                grid.innerHTML = data.map((item, i) => {
+                    const isDark = i % 2 === 0;
+                    const bg = isDark ? 'bg-black' : 'bg-white text-black';
+                    const border = isDark ? 'border-white/5 hover:border-white/20' : 'border-gray-200 hover:border-black';
+                    const dot = isDark ? 'bg-white' : 'bg-black';
+                    const label = isDark ? 'text-gray-600' : 'text-gray-400';
+                    const desc = isDark ? 'text-gray-400' : 'text-gray-500';
+                    const link = isDark ? 'text-white hover:text-gray-400' : 'text-black hover:text-gray-500';
+
+                    // Format date nicely if present
+                    let dateStr = '';
+                    if (item.date) {
+                        const d = new Date(item.date);
+                        dateStr = `<p class="text-[10px] ${label} mb-3">${d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })}</p>`;
+                    }
+
+                    return `
+                    <article class="${bg} p-8 md:p-10 border ${border} transition-colors duration-300 flex flex-col">
+                        <div class="flex items-center gap-3 mb-4">
+                            <span class="w-2 h-2 ${dot} rounded-full"></span>
+                            <span class="text-[10px] font-semibold tracking-[0.2em] uppercase ${label}">Announcement</span>
+                        </div>
+                        ${dateStr}
+                        <h3 class="text-xl font-bold mb-3">${item.title}</h3>
+                        <p class="text-sm ${desc} leading-relaxed mb-6 flex-1">${item.description}</p>
+                        <a href="#" class="mt-auto inline-flex items-center gap-2 text-xs font-semibold tracking-[0.15em] uppercase ${link} transition-colors group">
+                            Read More ${arrow}
+                        </a>
+                    </article>`;
+                }).join('');
+            } catch (err) {
+                console.warn('Announcements fetch failed:', err);
+                showError(grid, true);
+            }
+        }
+
+        // ══════════════════════════════
+        // GALLERY
+        // ✅ FIX 2: uses imageUrlBuilder instead of raw ->url
+        // ══════════════════════════════
+        async function loadGallery() {
+            const grid = document.getElementById('gallery-grid');
+            try {
+                // Fetch the image reference object (not just a URL string)
+                const data = await withTimeout(
+                    readClient.fetch(`*[_type == "gallery"] | order(order asc) { image, alt }`)
+                    //                                                            ↑ fetch full image object
+                );
+                if (!data || data.length === 0) { showError(grid, true); return; }
+
+                grid.innerHTML = data.map(img => {
+                    // ✅ Use imageUrlBuilder for reliable CDN URLs + transforms
+                    let src = '';
+                    try {
+                        src = urlFor(img.image).width(600).height(450).fit('crop').quality(80).url();
+                    } catch {
+                        src = ''; // will show broken img if asset missing in Sanity
+                    }
+                    const alt = img.alt || 'Gallery image';
+                    return `
+                    <div class="overflow-hidden aspect-[4/3]">
+                        <img src="${src}" alt="${alt}" loading="lazy"
+                            class="w-full h-full object-cover grayscale hover:grayscale-0 hover:scale-105 transition-all duration-700" />
+                    </div>`;
+                }).join('');
+            } catch (err) {
+                console.warn('Gallery fetch failed:', err);
+                showError(grid, true);
+            }
+        }
+
+        // ══════════════════════════════
+        // BOOT — parallel load
+        // ══════════════════════════════
+        loadSchedule();
+        loadAnnouncements();
+        loadGallery();
+    </script>
+
+    <!-- ═══════════════════════════════════════════════
+         ADMIN PANEL — Built-in Dashboard
+         Access: add #admin to the URL
+    ═══════════════════════════════════════════════ -->
+
+    <!-- Admin overlay (hidden by default) -->
+    <div id="admin-panel" class="fixed inset-0 z-[200] hidden" style="background:#0a0a0a;">
+
+        <!-- LOGIN SCREEN -->
+        <div id="admin-login" class="flex items-center justify-center min-h-screen">
+            <div class="w-full max-w-sm mx-4">
+                <div class="text-center mb-10">
+                    <p class="text-3xl font-black tracking-tight text-white mb-1">Ensō</p>
+                    <p class="text-xs text-gray-600 tracking-[0.2em] uppercase mb-8">Admin Dashboard</p>
+                    <div class="w-8 h-px bg-white/20 mx-auto"></div>
+                </div>
+                <div class="space-y-4">
+                    <div>
+                        <label
+                            class="block text-xs font-semibold tracking-[0.15em] uppercase text-gray-500 mb-2">Password</label>
+                        <input type="password" id="admin-password-input"
+                            class="w-full bg-white/5 border border-white/10 px-4 py-3 text-sm text-white placeholder-gray-600 focus:outline-none focus:border-white/40 transition-colors"
+                            placeholder="Enter admin password" />
+                    </div>
+                    <button id="admin-login-btn"
+                        class="w-full bg-white text-black font-bold text-sm px-8 py-3.5 tracking-wider uppercase hover:bg-gray-200 transition-colors">
+                        Enter Dashboard
+                    </button>
+                    <p id="admin-login-error" class="text-red-400 text-xs text-center hidden">Incorrect password</p>
+                </div>
+                <button id="admin-close-login"
+                    class="w-full text-center text-xs text-gray-700 hover:text-gray-400 transition-colors mt-6 py-2">
+                    ← Back to site
+                </button>
+            </div>
+        </div>
+
+        <!-- DASHBOARD SCREEN (hidden until login) -->
+        <div id="admin-dashboard" class="hidden flex-col h-full overflow-hidden">
+
+            <!-- Admin Header -->
+            <div class="border-b border-white/10 bg-black/60 backdrop-blur shrink-0 sticky top-0 z-40">
+                <div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
+                    <div class="flex items-center gap-4">
+                        <p class="font-black text-white text-lg tracking-tight">Ensō <span
+                                class="text-gray-500 font-normal text-sm">Admin</span></p>
+                        <!-- Nav tabs -->
+                        <div class="hidden md:flex items-center gap-1 ml-4">
+                            <button onclick="adminShowTab('announcements')"
+                                class="admin-tab active-tab px-4 py-2 text-xs font-semibold tracking-[0.1em] uppercase transition-colors"
+                                data-tab="announcements">Announcements</button>
+                            <button onclick="adminShowTab('schedule')"
+                                class="admin-tab px-4 py-2 text-xs font-semibold tracking-[0.1em] uppercase transition-colors"
+                                data-tab="schedule">Schedule</button>
+                            <button onclick="adminShowTab('bookings')"
+                                class="admin-tab px-4 py-2 text-xs font-semibold tracking-[0.1em] uppercase transition-colors"
+                                data-tab="bookings">Bookings</button>
+                            <button onclick="adminShowTab('gallery')"
+                                class="admin-tab px-4 py-2 text-xs font-semibold tracking-[0.1em] uppercase transition-colors"
+                                data-tab="gallery">Gallery</button>
+                        </div>
+                    </div>
+                    <button id="admin-logout"
+                        class="text-xs text-gray-600 hover:text-white transition-colors tracking-[0.1em] uppercase">Logout</button>
+                </div>
+                <!-- Mobile tabs -->
+                <div class="md:hidden flex overflow-x-auto border-t border-white/5">
+                    <button onclick="adminShowTab('announcements')"
+                        class="admin-tab active-tab flex-shrink-0 px-4 py-3 text-xs font-semibold tracking-[0.1em] uppercase"
+                        data-tab="announcements">Announcements</button>
+                    <button onclick="adminShowTab('schedule')"
+                        class="admin-tab flex-shrink-0 px-4 py-3 text-xs font-semibold tracking-[0.1em] uppercase"
+                        data-tab="schedule">Schedule</button>
+                    <button onclick="adminShowTab('bookings')"
+                        class="admin-tab flex-shrink-0 px-4 py-3 text-xs font-semibold tracking-[0.1em] uppercase"
+                        data-tab="bookings">Bookings</button>
+                    <button onclick="adminShowTab('gallery')"
+                        class="admin-tab flex-shrink-0 px-4 py-3 text-xs font-semibold tracking-[0.1em] uppercase"
+                        data-tab="gallery">Gallery</button>
+                </div>
+            </div>
+
+            <!-- Dashboard Content -->
+            <div class="flex-1 overflow-y-auto">
+                <div class="max-w-6xl mx-auto px-4 py-8">
+
+                    <!-- ── ANNOUNCEMENTS TAB ── -->
+                    <div id="tab-announcements" class="admin-tab-content">
+                        <div class="flex items-center justify-between mb-8">
+                            <div>
+                                <h2 class="text-2xl font-black text-white tracking-tight">Announcements</h2>
+                                <p class="text-gray-600 text-sm mt-1">Manage your notice board posts</p>
+                            </div>
+                            <button onclick="adminOpenAnnouncementForm()"
+                                class="bg-white text-black text-xs font-bold px-5 py-2.5 tracking-wider uppercase hover:bg-gray-200 transition-colors">
+                                + New Post
+                            </button>
+                        </div>
+
+                        <!-- New/Edit Announcement Form -->
+                        <div id="announcement-form" class="hidden bg-white/5 border border-white/10 p-6 mb-8">
+                            <h3 id="announcement-form-title"
+                                class="text-sm font-bold text-white uppercase tracking-[0.15em] mb-6">New Announcement
+                            </h3>
+                            <input type="hidden" id="ann-edit-id" />
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+                                <div class="md:col-span-2">
+                                    <label
+                                        class="block text-xs font-semibold tracking-[0.12em] uppercase text-gray-500 mb-2">Title</label>
+                                    <input type="text" id="ann-title"
+                                        class="w-full bg-black border border-white/10 px-4 py-3 text-sm text-white placeholder-gray-700 focus:outline-none focus:border-white/40 transition-colors"
+                                        placeholder="Announcement title" />
+                                </div>
+                                <div class="md:col-span-2">
+                                    <label
+                                        class="block text-xs font-semibold tracking-[0.12em] uppercase text-gray-500 mb-2">Description</label>
+                                    <textarea id="ann-description" rows="4"
+                                        class="w-full bg-black border border-white/10 px-4 py-3 text-sm text-white placeholder-gray-700 focus:outline-none focus:border-white/40 transition-colors resize-none"
+                                        placeholder="Announcement body text..."></textarea>
+                                </div>
+                                <div>
+                                    <label
+                                        class="block text-xs font-semibold tracking-[0.12em] uppercase text-gray-500 mb-2">Date</label>
+                                    <input type="date" id="ann-date"
+                                        class="w-full bg-black border border-white/10 px-4 py-3 text-sm text-white focus:outline-none focus:border-white/40 transition-colors" />
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <button onclick="adminSaveAnnouncement()"
+                                    class="bg-white text-black text-xs font-bold px-6 py-3 tracking-wider uppercase hover:bg-gray-200 transition-colors">
+                                    Save
+                                </button>
+                                <button onclick="adminCloseAnnouncementForm()"
+                                    class="text-xs text-gray-600 hover:text-white transition-colors tracking-[0.1em] uppercase px-3 py-3">
+                                    Cancel
+                                </button>
+                                <span id="ann-save-status" class="text-xs text-gray-500 ml-2"></span>
+                            </div>
+                        </div>
+
+                        <!-- Announcements List -->
+                        <div id="admin-announcements-list" class="space-y-3">
+                            <div class="text-gray-700 text-sm py-8 text-center">Loading...</div>
+                        </div>
+                    </div>
+
+                    <!-- ── SCHEDULE TAB ── -->
+                    <div id="tab-schedule" class="admin-tab-content hidden">
+                        <div class="flex items-center justify-between mb-8">
+                            <div>
+                                <h2 class="text-2xl font-black text-white tracking-tight">Schedule</h2>
+                                <p class="text-gray-600 text-sm mt-1">Manage weekly class timetable</p>
+                            </div>
+                            <button onclick="adminOpenScheduleForm()"
+                                class="bg-white text-black text-xs font-bold px-5 py-2.5 tracking-wider uppercase hover:bg-gray-200 transition-colors">
+                                + Add Class
+                            </button>
+                        </div>
+
+                        <!-- New/Edit Schedule Form -->
+                        <div id="schedule-form" class="hidden bg-white/5 border border-white/10 p-6 mb-8">
+                            <h3 id="schedule-form-title"
+                                class="text-sm font-bold text-white uppercase tracking-[0.15em] mb-6">New Class</h3>
+                            <input type="hidden" id="sch-edit-id" />
+                            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 mb-4">
+                                <div>
+                                    <label
+                                        class="block text-xs font-semibold tracking-[0.12em] uppercase text-gray-500 mb-2">Day</label>
+                                    <select id="sch-day"
+                                        class="w-full bg-black border border-white/10 px-4 py-3 text-sm text-white focus:outline-none focus:border-white/40 transition-colors">
+                                        <option value="">Select day</option>
+                                        <option>Monday</option>
+                                        <option>Tuesday</option>
+                                        <option>Wednesday</option>
+                                        <option>Thursday</option>
+                                        <option>Friday</option>
+                                        <option>Saturday</option>
+                                        <option>Sunday</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label
+                                        class="block text-xs font-semibold tracking-[0.12em] uppercase text-gray-500 mb-2">Class
+                                        Name</label>
+                                    <input type="text" id="sch-class"
+                                        class="w-full bg-black border border-white/10 px-4 py-3 text-sm text-white placeholder-gray-700 focus:outline-none focus:border-white/40 transition-colors"
+                                        placeholder="e.g. BJJ Fundamentals" />
+                                </div>
+                                <div>
+                                    <label
+                                        class="block text-xs font-semibold tracking-[0.12em] uppercase text-gray-500 mb-2">Start
+                                        Time</label>
+                                    <input type="time" id="sch-start"
+                                        class="w-full bg-black border border-white/10 px-4 py-3 text-sm text-white focus:outline-none focus:border-white/40 transition-colors" />
+                                </div>
+                                <div>
+                                    <label
+                                        class="block text-xs font-semibold tracking-[0.12em] uppercase text-gray-500 mb-2">End
+                                        Time</label>
+                                    <input type="time" id="sch-end"
+                                        class="w-full bg-black border border-white/10 px-4 py-3 text-sm text-white focus:outline-none focus:border-white/40 transition-colors" />
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <button onclick="adminSaveSchedule()"
+                                    class="bg-white text-black text-xs font-bold px-6 py-3 tracking-wider uppercase hover:bg-gray-200 transition-colors">Save</button>
+                                <button onclick="adminCloseScheduleForm()"
+                                    class="text-xs text-gray-600 hover:text-white transition-colors tracking-[0.1em] uppercase px-3 py-3">Cancel</button>
+                                <span id="sch-save-status" class="text-xs text-gray-500 ml-2"></span>
+                            </div>
+                        </div>
+
+                        <!-- Schedule List -->
+                        <div id="admin-schedule-list" class="space-y-2">
+                            <div class="text-gray-700 text-sm py-8 text-center">Loading...</div>
+                        </div>
+                    </div>
+
+                    <!-- ── BOOKINGS TAB ── -->
+                    <div id="tab-bookings" class="admin-tab-content hidden">
+                        <div class="flex items-center justify-between mb-8">
+                            <div>
+                                <h2 class="text-2xl font-black text-white tracking-tight">Bookings & Availability</h2>
+                                <p class="text-gray-600 text-sm mt-1">Manage available slots and view reservations</p>
+                            </div>
+                            <button onclick="adminLoadBookings(); adminLoadAvailability()"
+                                class="border border-white/20 text-white text-xs font-bold px-5 py-2.5 tracking-wider uppercase hover:border-white/60 transition-colors">
+                                ↻ Refresh
+                            </button>
+                        </div>
+
+                        <!-- ── SECTION A: MANAGE AVAILABLE SLOTS ── -->
+                        <div class="bg-white/5 border border-white/10 p-6 mb-12">
+                            <h3 class="text-sm font-bold text-white uppercase tracking-[0.15em] mb-6">Manage Available
+                                Slots</h3>
+
+                            <div class="flex gap-4 mb-6">
+                                <label
+                                    class="flex items-center gap-2 text-white text-sm cursor-pointer border border-white/10 px-4 py-3 hover:border-white/30 transition-colors">
+                                    <input type="radio" name="avail-mode" value="recurring" checked
+                                        onchange="window.adminSwitchAvailMode('recurring')" class="accent-white">
+                                    Recurring Weekly
+                                </label>
+                                <label
+                                    class="flex items-center gap-2 text-white text-sm cursor-pointer border border-white/10 px-4 py-3 hover:border-white/30 transition-colors">
+                                    <input type="radio" name="avail-mode" value="override"
+                                        onchange="window.adminSwitchAvailMode('override')" class="accent-white">
+                                    One-Time Override
+                                </label>
+                            </div>
+
+                            <div id="avail-recurring-selector" class="mb-6">
+                                <label
+                                    class="block text-xs font-semibold tracking-[0.12em] uppercase text-gray-500 mb-2">Select
+                                    Day</label>
+                                <select id="avail-day" onchange="window.adminLoadAvailability()"
+                                    class="w-full bg-black border border-white/10 px-4 py-3 text-sm text-white focus:outline-none focus:border-white/40 transition-colors">
+                                    <option value="">-- Choose a day --</option>
+                                    <option value="Monday">Monday</option>
+                                    <option value="Tuesday">Tuesday</option>
+                                    <option value="Wednesday">Wednesday</option>
+                                    <option value="Thursday">Thursday</option>
+                                    <option value="Friday">Friday</option>
+                                    <option value="Saturday">Saturday</option>
+                                    <option value="Sunday">Sunday</option>
+                                </select>
+                            </div>
+
+                            <div id="avail-override-selector" class="mb-6 hidden">
+                                <label
+                                    class="block text-xs font-semibold tracking-[0.12em] uppercase text-gray-500 mb-2">Select
+                                    Date</label>
+                                <div id="admin-dates-container"
+                                    class="flex gap-2 overflow-x-auto pb-4 snap-x hide-scrollbar"></div>
+                            </div>
+
+                            <div id="avail-management" class="hidden">
+                                <div class="mb-4">
+                                    <label
+                                        class="block text-xs font-semibold tracking-[0.12em] uppercase text-gray-500 mb-2">Current
+                                        Slots</label>
+                                    <ul id="avail-slots-list" class="space-y-2 mb-4"></ul>
+                                </div>
+                                <div class="flex items-center gap-2 mb-6">
+                                    <input type="text" id="avail-new-slot"
+                                        class="flex-1 bg-black border border-white/10 px-4 py-3 text-sm text-white placeholder-gray-700 focus:outline-none focus:border-white/40 transition-colors"
+                                        placeholder="e.g. 10:00–10:45" />
+                                    <button onclick="window.adminAddSlot()"
+                                        class="bg-white text-black text-xs font-bold px-6 py-3.5 tracking-wider uppercase hover:bg-gray-200 transition-colors shrink-0">Add
+                                        Slot</button>
+                                </div>
+                                <div class="flex items-center gap-3 border-t border-white/10 pt-6">
+                                    <button onclick="window.adminSaveAvailability()"
+                                        class="bg-white text-black text-xs font-bold px-8 py-3 tracking-wider uppercase hover:bg-gray-200 transition-colors">Save
+                                        Availability</button>
+                                    <span id="avail-save-status" class="text-xs text-gray-500"></span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- ── SECTION B: BLOCK SPECIFIC DATE & TIME ── -->
+                        <div class="bg-white/5 border border-white/10 p-6 mb-12">
+                            <h3 class="text-sm font-bold text-white uppercase tracking-[0.15em] mb-6">Block a Specific
+                                Date & Time</h3>
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+                                <div>
+                                    <label
+                                        class="block text-xs font-semibold tracking-[0.12em] uppercase text-gray-500 mb-2">Select
+                                        Date</label>
+                                    <input type="date" id="block-date"
+                                        class="w-full bg-black border border-white/10 px-4 py-3 text-sm text-white focus:outline-none focus:border-white/40 transition-colors" />
+                                </div>
+                                <div>
+                                    <label
+                                        class="block text-xs font-semibold tracking-[0.12em] uppercase text-gray-500 mb-2">Time
+                                        Slot</label>
+                                    <input type="text" id="block-slot"
+                                        class="w-full bg-black border border-white/10 px-4 py-3 text-sm text-white placeholder-gray-700 focus:outline-none focus:border-white/40 transition-colors"
+                                        placeholder="e.g. 10:00–10:45" />
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-3 border-t border-white/10 pt-6">
+                                <button onclick="window.adminBlockSlot()"
+                                    class="bg-white text-black text-xs font-bold px-8 py-3 tracking-wider uppercase hover:bg-gray-200 transition-colors">Block
+                                    Slot</button>
+                                <span id="block-save-status" class="text-xs text-gray-500"></span>
+                            </div>
+                        </div>
+
+                        <!-- ── SECTION C: INCOMING BOOKINGS ── -->
+                        <h3 class="text-sm font-bold text-white uppercase tracking-[0.15em] mb-6">Incoming Bookings</h3>
+                        <div id="admin-bookings-list" class="space-y-2">
+                            <div class="text-gray-700 text-sm py-8 text-center">Loading...</div>
+                        </div>
+                    </div>
+
+                    <!-- ── GALLERY TAB ── -->
+                    <div id="tab-gallery" class="admin-tab-content hidden">
+                        <div class="flex items-center justify-between mb-8">
+                            <div>
+                                <h2 class="text-2xl font-black text-white tracking-tight">Gallery</h2>
+                                <p class="text-gray-600 text-sm mt-1">Upload and manage gym photos</p>
+                            </div>
+                        </div>
+
+                        <!-- Upload area -->
+                        <div class="bg-white/5 border border-dashed border-white/20 p-10 text-center mb-8 hover:border-white/40 transition-colors cursor-pointer"
+                            id="gallery-upload-area" onclick="document.getElementById('gallery-file-input').click()">
+                            <svg class="w-10 h-10 text-gray-600 mx-auto mb-4" fill="none" stroke="currentColor"
+                                stroke-width="1.5" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5m-13.5-9L12 3m0 0 4.5 4.5M12 3v13.5" />
+                            </svg>
+                            <p class="text-gray-400 text-sm font-medium mb-1">Click to upload images</p>
+                            <p class="text-gray-700 text-xs">PNG, JPG, WEBP up to 10MB each</p>
+                            <input type="file" id="gallery-file-input" multiple accept="image/*" class="hidden"
+                                onchange="adminUploadGalleryImages(this.files)" />
+                        </div>
+                        <div id="gallery-upload-status" class="text-xs text-gray-500 text-center mb-6 hidden"></div>
+
+                        <!-- Gallery grid -->
+                        <div id="admin-gallery-list" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3">
+                            <div class="text-gray-700 text-sm py-8 text-center col-span-full">Loading...</div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <style>
+        .admin-tab {
+            color: #4b5563;
+        }
+
+        .admin-tab:hover {
+            color: #9ca3af;
+        }
+
+        .admin-tab.active-tab {
+            color: #ffffff;
+            border-bottom: 2px solid white;
+        }
+
+        #admin-dashboard {
+            display: none;
+        }
+
+        #admin-dashboard.visible {
+            display: flex;
+        }
+
+        .admin-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 14px 16px;
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            margin-bottom: 4px;
+            background: rgba(255, 255, 255, 0.02);
+            transition: background 0.2s;
+        }
+
+        .admin-row:hover {
+            background: rgba(255, 255, 255, 0.05);
+        }
+    </style>
+
+    <script type="module">
+        // ══════════════════════════════
+        // Admin password — change this!
+        // ══════════════════════════════
+        const ADMIN_PASSWORD = 'enso2025';
+
+        const FULL_DAY_NAMES = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+
+        const client = window.adminWriteClient;
+        const adminReadClient = window.__sanityReadClient;
+        const adminBuilder = window.adminBuilder;
+
+        // ══════════════════════════════
+        // PANEL OPEN/CLOSE
+        // ══════════════════════════════
+        function checkAdminHash() {
+            if (window.location.hash === '#admin') {
+                document.getElementById('admin-panel').classList.remove('hidden');
+                document.body.style.overflow = 'hidden';
+            }
+        }
+        window.addEventListener('hashchange', checkAdminHash);
+        checkAdminHash();
+
+        document.getElementById('admin-close-login').addEventListener('click', () => {
+            window.location.hash = '';
+            document.getElementById('admin-panel').classList.add('hidden');
+            document.body.style.overflow = '';
+        });
+
+        document.getElementById('admin-logout').addEventListener('click', () => {
+            document.getElementById('admin-dashboard').classList.remove('visible');
+            document.getElementById('admin-login').classList.remove('hidden');
+            document.getElementById('admin-password-input').value = '';
+            window.location.hash = '';
+            document.getElementById('admin-panel').classList.add('hidden');
+            document.body.style.overflow = '';
+        });
+
+        // ══════════════════════════════
+        // LOGIN
+        // ══════════════════════════════
+        function doLogin() {
+            const val = document.getElementById('admin-password-input').value;
+            if (val === ADMIN_PASSWORD) {
+                document.getElementById('admin-login').classList.add('hidden');
+                document.getElementById('admin-dashboard').classList.add('visible');
+                document.getElementById('admin-login-error').classList.add('hidden');
+                adminShowTab('announcements');
+                adminLoadAnnouncements();
+            } else {
+                document.getElementById('admin-login-error').classList.remove('hidden');
+                document.getElementById('admin-password-input').value = '';
+            }
+        }
+        document.getElementById('admin-login-btn').addEventListener('click', doLogin);
+        document.getElementById('admin-password-input').addEventListener('keydown', e => { if (e.key === 'Enter') doLogin(); });
+
+        // ══════════════════════════════
+        // TABS
+        // ══════════════════════════════
+        window.adminShowTab = function (tab) {
+            document.querySelectorAll('.admin-tab-content').forEach(el => el.classList.add('hidden'));
+            document.querySelectorAll('.admin-tab').forEach(el => el.classList.remove('active-tab'));
+            document.getElementById('tab-' + tab).classList.remove('hidden');
+            document.querySelectorAll(`[data-tab="${tab}"]`).forEach(el => el.classList.add('active-tab'));
+
+            if (tab === 'announcements') adminLoadAnnouncements();
+            if (tab === 'schedule') adminLoadSchedule();
+            if (tab === 'bookings') adminLoadBookings();
+            if (tab === 'gallery') adminLoadGallery();
+        };
+
+        // ══════════════════════════════
+        // ANNOUNCEMENTS CRUD
+        // ══════════════════════════════
+        window.adminOpenAnnouncementForm = function (id, title, desc, date) {
+            document.getElementById('announcement-form').classList.remove('hidden');
+            document.getElementById('ann-edit-id').value = id || '';
+            document.getElementById('ann-title').value = title || '';
+            document.getElementById('ann-description').value = desc || '';
+            document.getElementById('ann-date').value = date || new Date().toISOString().slice(0, 10);
+            document.getElementById('announcement-form-title').textContent = id ? 'Edit Announcement' : 'New Announcement';
+            document.getElementById('ann-save-status').textContent = '';
+        };
+        window.adminCloseAnnouncementForm = function () {
+            document.getElementById('announcement-form').classList.add('hidden');
+        };
+
+        window.adminSaveAnnouncement = async function () {
+            const id = document.getElementById('ann-edit-id').value;
+            const title = document.getElementById('ann-title').value.trim();
+            const description = document.getElementById('ann-description').value.trim();
+            const date = document.getElementById('ann-date').value;
+            const status = document.getElementById('ann-save-status');
+
+            if (!title || !description) { status.textContent = 'Please fill in all fields.'; status.className = 'text-xs text-red-400 ml-2'; return; }
+            status.textContent = 'Saving…'; status.className = 'text-xs text-gray-500 ml-2';
+
+            try {
+                if (id) {
+                    await client.patch(id).set({ title, description, date }).commit();
+                } else {
+                    await client.create({ _type: 'announcement', title, description, date });
+                }
+                status.textContent = '✓ Saved!'; status.className = 'text-xs text-green-400 ml-2';
+                setTimeout(() => { adminCloseAnnouncementForm(); adminLoadAnnouncements(); }, 800);
+            } catch (err) {
+                status.textContent = 'Error: ' + err.message; status.className = 'text-xs text-red-400 ml-2';
+            }
+        };
+
+        window.adminDeleteAnnouncement = async function (id) {
+            if (!confirm('Delete this announcement?')) return;
+            try { await client.delete(id); adminLoadAnnouncements(); } catch (err) { alert('Error: ' + err.message); }
+        };
+
+        async function adminLoadAnnouncements() {
+            const list = document.getElementById('admin-announcements-list');
+            list.innerHTML = '<div class="text-gray-700 text-sm py-8 text-center">Loading...</div>';
+            try {
+                const data = await adminReadClient.fetch(`*[_type == "announcement"] | order(date desc) { _id, title, description, date }`);
+                if (!data.length) { list.innerHTML = '<div class="text-gray-700 text-sm py-8 text-center">No announcements yet.</div>'; return; }
+                list.innerHTML = data.map(item => `
+                    <div class="admin-row">
+                        <div class="flex-1 min-w-0">
+                            <p class="text-white text-sm font-semibold truncate">${item.title}</p>
+                            <p class="text-gray-600 text-xs mt-0.5 truncate">${item.description}</p>
+                        </div>
+                        <div class="flex items-center gap-2 ml-4 shrink-0">
+                            <span class="text-gray-700 text-xs">${item.date ? new Date(item.date).toLocaleDateString('en-GB') : ''}</span>
+                            <button onclick='window.adminOpenAnnouncementForm("${item._id}", ${JSON.stringify(item.title).replace(/'/g, "&#39;")}, ${JSON.stringify(item.description).replace(/'/g, "&#39;")}, "${item.date || ''}")'
+                                class="text-xs text-gray-400 hover:text-white border border-white/10 hover:border-white/30 px-3 py-1.5 transition-colors">Edit</button>
+                            <button onclick="window.adminDeleteAnnouncement('${item._id}')"
+                                class="text-xs text-gray-600 hover:text-red-400 border border-white/10 hover:border-red-400/30 px-3 py-1.5 transition-colors">Delete</button>
+                        </div>
+                    </div>`).join('');
+            } catch (err) { list.innerHTML = `<div class="text-red-400 text-sm py-8 text-center">Error loading: ${err.message}</div>`; }
+        }
+        window.adminLoadAnnouncements = adminLoadAnnouncements;
+
+        // ══════════════════════════════
+        // SCHEDULE CRUD
+        // ══════════════════════════════
+        const ADMIN_DAY_ORDER = { Monday: 0, Tuesday: 1, Wednesday: 2, Thursday: 3, Friday: 4, Saturday: 5, Sunday: 6 };
+
+        window.adminOpenScheduleForm = function (id, day, cls, start, end) {
+            document.getElementById('schedule-form').classList.remove('hidden');
+            document.getElementById('sch-edit-id').value = id || '';
+            document.getElementById('sch-day').value = day || '';
+            document.getElementById('sch-class').value = cls || '';
+            document.getElementById('sch-start').value = start || '';
+            document.getElementById('sch-end').value = end || '';
+            document.getElementById('schedule-form-title').textContent = id ? 'Edit Class' : 'New Class';
+            document.getElementById('sch-save-status').textContent = '';
+        };
+        window.adminCloseScheduleForm = function () { document.getElementById('schedule-form').classList.add('hidden'); };
+
+        window.adminSaveSchedule = async function () {
+            const id = document.getElementById('sch-edit-id').value;
+            const day = document.getElementById('sch-day').value;
+            const class_name = document.getElementById('sch-class').value.trim();
+            const start_time = document.getElementById('sch-start').value;
+            const end_time = document.getElementById('sch-end').value;
+            const status = document.getElementById('sch-save-status');
+
+            if (!day || !class_name || !start_time || !end_time) { status.textContent = 'Fill in all fields.'; status.className = 'text-xs text-red-400 ml-2'; return; }
+            status.textContent = 'Saving…'; status.className = 'text-xs text-gray-500 ml-2';
+
+            try {
+                const dayIndex = ADMIN_DAY_ORDER[day] ?? 99;
+                if (id) {
+                    await client.patch(id).set({ day, class_name, start_time, end_time, dayIndex }).commit();
+                } else {
+                    await client.create({ _type: 'schedule', day, class_name, start_time, end_time, dayIndex });
+                }
+                status.textContent = '✓ Saved!'; status.className = 'text-xs text-green-400 ml-2';
+                setTimeout(() => { adminCloseScheduleForm(); adminLoadSchedule(); }, 800);
+            } catch (err) { status.textContent = 'Error: ' + err.message; status.className = 'text-xs text-red-400 ml-2'; }
+        };
+
+        window.adminDeleteSchedule = async function (id) {
+            if (!confirm('Delete this class?')) return;
+            try { await client.delete(id); adminLoadSchedule(); } catch (err) { alert('Error: ' + err.message); }
+        };
+
+        async function adminLoadSchedule() {
+            const list = document.getElementById('admin-schedule-list');
+            list.innerHTML = '<div class="text-gray-700 text-sm py-8 text-center">Loading...</div>';
+            try {
+                const data = await adminReadClient.fetch(`*[_type == "schedule"] | order(dayIndex asc, start_time asc) { _id, day, class_name, start_time, end_time }`);
+                if (!data.length) { list.innerHTML = '<div class="text-gray-700 text-sm py-8 text-center">No classes yet.</div>'; return; }
+                list.innerHTML = data.map(item => `
+                    <div class="admin-row">
+                        <div class="flex items-center gap-4 flex-1 min-w-0">
+                            <span class="text-gray-500 text-xs w-20 shrink-0">${item.day}</span>
+                            <span class="text-white text-sm font-semibold">${item.class_name}</span>
+                            <span class="text-gray-600 text-xs">${item.start_time} – ${item.end_time}</span>
+                        </div>
+                        <div class="flex items-center gap-2 ml-4 shrink-0">
+                            <button onclick='window.adminOpenScheduleForm("${item._id}", "${item.day}", ${JSON.stringify(item.class_name).replace(/'/g, "&#39;")}, "${item.start_time}", "${item.end_time}")'
+                                class="text-xs text-gray-400 hover:text-white border border-white/10 hover:border-white/30 px-3 py-1.5 transition-colors">Edit</button>
+                            <button onclick="window.adminDeleteSchedule('${item._id}')"
+                                class="text-xs text-gray-600 hover:text-red-400 border border-white/10 hover:border-red-400/30 px-3 py-1.5 transition-colors">Delete</button>
+                        </div>
+                    </div>`).join('');
+            } catch (err) { list.innerHTML = `<div class="text-red-400 text-sm py-8 text-center">Error: ${err.message}</div>`; }
+        }
+        window.adminLoadSchedule = adminLoadSchedule;
+
+        // ══════════════════════════════
+        // AVAILABILITY MANAGEMENT
+        // ══════════════════════════════
+        let currentAvailId = null;
+        let currentSlots = [];
+        let currentAvailMode = 'recurring';
+        let currentAvailDate = null;
+
+        window.adminSwitchAvailMode = function (mode) {
+            currentAvailMode = mode;
+            if (mode === 'recurring') {
+                document.getElementById('avail-recurring-selector').classList.remove('hidden');
+                document.getElementById('avail-override-selector').classList.add('hidden');
+            } else {
+                document.getElementById('avail-recurring-selector').classList.add('hidden');
+                document.getElementById('avail-override-selector').classList.remove('hidden');
+                if (!document.getElementById('admin-dates-container').innerHTML) {
+                    adminRenderDates();
+                }
+            }
+            document.getElementById('avail-management').classList.add('hidden');
+            document.getElementById('avail-day').value = '';
+            currentAvailDate = null;
+            document.getElementById('admin-dates-container').querySelectorAll('button').forEach(btn => {
+                btn.classList.remove('bg-white', 'text-black', 'border-white');
+                btn.classList.add('border-white/20');
+                btn.querySelectorAll('p').forEach(p => p.classList.remove('text-black', 'text-gray-600'));
+                btn.querySelectorAll('p')[1].classList.add('text-white');
+            });
+            document.getElementById('avail-save-status').textContent = '';
+        };
+
+        function adminRenderDates() {
+            const container = document.getElementById('admin-dates-container');
+            container.innerHTML = '';
+            const today = new Date();
+            for (let i = 0; i < 7; i++) {
+                const d = new Date(today);
+                d.setDate(today.getDate() + i);
+                const dateKey = d.toISOString().split('T')[0];
+
+                const card = document.createElement('button');
+                card.className = 'snap-start flex-shrink-0 w-20 md:w-24 py-4 border border-white/20 text-center transition-all duration-200 hover:border-white cursor-pointer';
+                card.dataset.date = dateKey;
+                card.innerHTML = `
+                    <p class="text-[10px] font-semibold tracking-[0.15em] uppercase text-gray-400 mb-1">${FULL_DAY_NAMES[d.getDay()].slice(0, 3)}</p>
+                    <p class="text-2xl font-black text-white">${d.getDate()}</p>
+                    <p class="text-[10px] text-gray-400 mt-1">${new Date(d).toLocaleDateString('en-GB', { month: 'short' })}</p>`;
+                card.addEventListener('click', () => adminSelectDate(dateKey, card));
+                container.appendChild(card);
+            }
+        }
+
+        window.adminSelectDate = function (dateKey, card) {
+            currentAvailDate = dateKey;
+            const container = document.getElementById('admin-dates-container');
+            container.querySelectorAll('button').forEach(btn => {
+                btn.classList.remove('bg-white', 'text-black', 'border-white');
+                btn.classList.add('border-white/20');
+                btn.querySelectorAll('p').forEach(p => p.classList.remove('text-black', 'text-gray-600'));
+                btn.querySelectorAll('p')[1].classList.add('text-white');
+            });
+            card.classList.add('bg-white', 'text-black', 'border-white');
+            card.classList.remove('border-white/20');
+            card.querySelectorAll('p').forEach(p => { p.classList.remove('text-gray-400'); p.classList.add('text-gray-600'); });
+            card.querySelectorAll('p')[1].classList.remove('text-white');
+            card.querySelectorAll('p')[1].classList.add('text-black');
+
+            window.adminLoadAvailability();
+        };
+
+        window.adminLoadAvailability = async function () {
+            const mgt = document.getElementById('avail-management');
+            const list = document.getElementById('avail-slots-list');
+            const status = document.getElementById('avail-save-status');
+            let query, params;
+
+            if (currentAvailMode === 'recurring') {
+                const day = document.getElementById('avail-day').value;
+                if (!day) { mgt.classList.add('hidden'); return; }
+                query = `*[_type == "availability" && dayOfWeek == $day][0]{ _id, slots }`;
+                params = { day };
+            } else {
+                if (!currentAvailDate) { mgt.classList.add('hidden'); return; }
+                query = `*[_type == "availability_override" && date == $date][0]{ _id, slots }`;
+                params = { date: currentAvailDate };
+            }
+
+            mgt.classList.remove('hidden');
+            list.innerHTML = '<li class="text-gray-500 text-xs py-2">Loading...</li>';
+            status.textContent = '';
+            currentAvailId = null;
+            currentSlots = [];
+
+            try {
+                const data = await adminReadClient.fetch(query, params);
+                if (data) {
+                    currentAvailId = data._id;
+                    currentSlots = data.slots || [];
+                }
+                adminRenderSlots();
+            } catch (err) {
+                list.innerHTML = `<li class="text-red-400 text-xs py-2">Error: ${err.message}</li>`;
+            }
+        };
+
+        function adminRenderSlots() {
+            const list = document.getElementById('avail-slots-list');
+            if (!currentSlots.length) {
+                list.innerHTML = '<li class="text-gray-600 text-xs py-2 italic">No slots defined.</li>';
+                return;
+            }
+
+            // sort slots alphabetically (which works for HH:MM format normally)
+            currentSlots.sort();
+
+            list.innerHTML = currentSlots.map((slot, idx) => `
+                <li class="flex items-center justify-between bg-white/5 border border-white/10 px-4 py-2">
+                    <span class="text-white text-sm font-semibold">${slot}</span>
+                    <button onclick="window.adminRemoveSlot(${idx})" class="text-xs text-gray-500 hover:text-red-400 transition-colors">✕ Remove</button>
+                </li>
+            `).join('');
+        }
+
+        window.adminAddSlot = function () {
+            const input = document.getElementById('avail-new-slot');
+            const slot = input.value.trim();
+            if (!slot) return;
+            if (currentSlots.includes(slot)) { alert('Slot already exists!'); return; }
+            currentSlots.push(slot);
+            input.value = '';
+            adminRenderSlots();
+            document.getElementById('avail-save-status').textContent = 'Unsaved changes';
+            document.getElementById('avail-save-status').className = 'text-xs text-yellow-500';
+        };
+
+        window.adminRemoveSlot = function (idx) {
+            currentSlots.splice(idx, 1);
+            adminRenderSlots();
+            document.getElementById('avail-save-status').textContent = 'Unsaved changes';
+            document.getElementById('avail-save-status').className = 'text-xs text-yellow-500';
+        };
+
+        window.adminSaveAvailability = async function () {
+            const status = document.getElementById('avail-save-status');
+            status.textContent = 'Saving…'; status.className = 'text-xs text-gray-500';
+
+            try {
+                if (currentAvailMode === 'recurring') {
+                    const day = document.getElementById('avail-day').value;
+                    if (!day) return;
+
+                    if (currentAvailId) {
+                        await client.patch(currentAvailId).set({ slots: currentSlots }).commit();
+                    } else {
+                        const res = await client.create({ _type: 'availability', dayOfWeek: day, slots: currentSlots });
+                        currentAvailId = res._id;
+                    }
+                } else {
+                    if (!currentAvailDate) return;
+
+                    if (currentAvailId) {
+                        await client.patch(currentAvailId).set({ slots: currentSlots }).commit();
+                    } else {
+                        const res = await client.create({ _type: 'availability_override', date: currentAvailDate, slots: currentSlots });
+                        currentAvailId = res._id;
+                    }
+                }
+
+                status.textContent = '✓ Saved!'; status.className = 'text-xs text-green-400';
+            } catch (err) {
+                status.textContent = 'Error: ' + err.message; status.className = 'text-xs text-red-400';
+            }
+        };
+
+        // ══════════════════════════════
+        // BLOCK DATE & TIME
+        // ══════════════════════════════
+        window.adminBlockSlot = async function () {
+            const date = document.getElementById('block-date').value;
+            const slot = document.getElementById('block-slot').value.trim();
+            const status = document.getElementById('block-save-status');
+
+            if (!date || !slot) {
+                status.textContent = 'Select date and slot.';
+                status.className = 'text-xs text-red-400';
+                return;
+            }
+
+            status.textContent = 'Checking…';
+            status.className = 'text-xs text-gray-500';
+
+            try {
+                // Check if existing booking exists
+                const existing = await client.fetch(`*[_type == "booking" && date == $date && timeslot == $slot][0]`, { date, slot });
+                if (existing) {
+                    status.textContent = 'This slot is already blocked/booked.';
+                    status.className = 'text-xs text-yellow-500';
+                    return;
+                }
+
+                status.textContent = 'Blocking…';
+                await client.create({
+                    _type: 'booking',
+                    name: '— Reserved —',
+                    phone: 'admin',
+                    date: date,
+                    timeslot: slot
+                });
+
+                status.textContent = '✓ Slot blocked successfully';
+                status.className = 'text-xs text-green-400';
+                document.getElementById('block-slot').value = '';
+
+                // Refresh bookings list
+                adminLoadBookings();
+            } catch (err) {
+                status.textContent = 'Error: ' + err.message;
+                status.className = 'text-xs text-red-400';
+            }
+        };
+
+        // ══════════════════════════════
+        // BLOCK DATE & TIME
+        // ══════════════════════════════
+        window.adminBlockSlot = async function () {
+            const date = document.getElementById('block-date').value;
+            const slot = document.getElementById('block-slot').value.trim();
+            const status = document.getElementById('block-save-status');
+
+            if (!date || !slot) {
+                status.textContent = 'Select date and slot.';
+                status.className = 'text-xs text-red-400';
+                return;
+            }
+
+            status.textContent = 'Checking…';
+            status.className = 'text-xs text-gray-500';
+
+            try {
+                // Check if existing booking exists
+                const existing = await client.fetch(`*[_type == "booking" && date == $date && timeslot == $slot][0]`, { date, slot });
+                if (existing) {
+                    status.textContent = 'This slot is already blocked/booked.';
+                    status.className = 'text-xs text-yellow-500';
+                    return;
+                }
+
+                status.textContent = 'Blocking…';
+                await client.create({
+                    _type: 'booking',
+                    name: '— Reserved —',
+                    phone: 'admin',
+                    date: date,
+                    timeslot: slot
+                });
+
+                status.textContent = '✓ Slot blocked successfully';
+                status.className = 'text-xs text-green-400';
+                document.getElementById('block-slot').value = '';
+
+                // Refresh bookings list
+                adminLoadBookings();
+            } catch (err) {
+                status.textContent = 'Error: ' + err.message;
+                status.className = 'text-xs text-red-400';
+            }
+        };
+
+        // ══════════════════════════════
+        // BOOKINGS (read-only view)
+        // ══════════════════════════════
+        async function adminLoadBookings() {
+            const list = document.getElementById('admin-bookings-list');
+            list.innerHTML = '<div class="text-gray-700 text-sm py-8 text-center">Loading...</div>';
+            try {
+                const data = await client.fetch(`*[_type == "booking"] | order(date asc, timeslot asc) { _id, name, phone, date, timeslot, _createdAt }`);
+                if (!data.length) { list.innerHTML = '<div class="text-gray-700 text-sm py-8 text-center">No bookings yet.</div>'; return; }
+
+                // Group by date
+                const grouped = {};
+                data.forEach(b => { if (!grouped[b.date]) grouped[b.date] = []; grouped[b.date].push(b); });
+
+                list.innerHTML = Object.keys(grouped).sort().map(date => `
+                    <div class="mb-6">
+                        <p class="text-xs font-semibold tracking-[0.15em] uppercase text-gray-500 mb-2 px-1">${new Date(date + 'T00:00:00').toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' })}</p>
+                        ${grouped[date].map(b => {
+                    if (b.phone === 'admin') {
+                        return `
+                                <div class="admin-row opacity-60">
+                                    <div class="flex items-center gap-4 flex-1">
+                                        <span class="text-gray-400 text-sm font-semibold w-32 shrink-0">${b.timeslot}</span>
+                                        <span class="text-gray-500 text-sm flex items-center gap-2">🔒 Reserved by Admin</span>
+                                    </div>
+                                    <button onclick="window.adminDeleteBooking('${b._id}')" class="text-xs text-gray-700 hover:text-red-400 border border-white/5 hover:border-red-400/30 px-3 py-1.5 transition-colors ml-4">✕</button>
+                                </div>`;
+                    }
+                    return `
+                                <div class="admin-row">
+                                    <div class="flex items-center gap-4 flex-1">
+                                        <span class="text-white text-sm font-semibold w-32 shrink-0">${b.timeslot}</span>
+                                        <span class="text-gray-300 text-sm">${b.name}</span>
+                                        <span class="text-gray-600 text-xs">${b.phone}</span>
+                                    </div>
+                                    <button onclick="window.adminDeleteBooking('${b._id}')" class="text-xs text-gray-700 hover:text-red-400 border border-white/5 hover:border-red-400/30 px-3 py-1.5 transition-colors ml-4">✕</button>
+                                </div>`;
+                }).join('')}
+                    </div>`).join('');
+            } catch (err) { list.innerHTML = `<div class="text-red-400 text-sm py-8 text-center">Error: ${err.message}</div>`; }
+        }
+        window.adminLoadBookings = adminLoadBookings;
+
+        window.adminDeleteBooking = async function (id) {
+            if (!confirm('Cancel this booking?')) return;
+            try { await client.delete(id); adminLoadBookings(); } catch (err) { alert('Error: ' + err.message); }
+        };
+
+        // ══════════════════════════════
+        // GALLERY
+        // ══════════════════════════════
+        window.adminUploadGalleryImages = async function (files) {
+            const status = document.getElementById('gallery-upload-status');
+            status.classList.remove('hidden');
+            status.textContent = `Uploading ${files.length} image(s)…`;
+
+            let done = 0;
+            for (const file of files) {
+                try {
+                    const asset = await client.assets.upload('image', file, { filename: file.name });
+                    await client.create({ _type: 'gallery', alt: file.name.replace(/\.[^.]+$/, ''), image: { _type: 'image', asset: { _type: 'reference', _ref: asset._id } }, order: Date.now() });
+                    done++;
+                    status.textContent = `Uploaded ${done}/${files.length}…`;
+                } catch (err) {
+                    status.textContent = `Error uploading ${file.name}: ${err.message}`;
+                }
+            }
+            status.textContent = `✓ Done! ${done} image(s) uploaded.`;
+            adminLoadGallery();
+        };
+
+        window.adminDeleteGalleryItem = async function (id) {
+            if (!confirm('Remove this image?')) return;
+            try {
+                const doc = await adminReadClient.fetch(`*[_id == $id][0]`, { id });
+                if (doc && doc.image && doc.image.asset && doc.image.asset._ref) {
+                    await client.delete(doc.image.asset._ref);
+                }
+                await client.delete(id);
+                adminLoadGallery();
+            } catch (err) { alert('Error: ' + err.message); }
+        };
+
+        async function adminLoadGallery() {
+            const grid = document.getElementById('admin-gallery-list');
+            grid.innerHTML = '<div class="text-gray-700 text-sm py-8 text-center col-span-full">Loading...</div>';
+            try {
+                const data = await adminReadClient.fetch(`*[_type == "gallery"] | order(order asc) { _id, image, alt }`);
+                if (!data.length) { grid.innerHTML = '<div class="text-gray-700 text-sm py-8 text-center col-span-full">No images yet. Upload some above!</div>'; return; }
+                grid.innerHTML = data.map(img => {
+                    let src = '';
+                    try { src = adminBuilder.image(img.image).width(300).height(225).fit('crop').url(); } catch { }
+                    return `
+                    <div class="relative group aspect-[4/3] overflow-hidden bg-white/5">
+                        <img src="${src}" alt="${img.alt}" class="w-full h-full object-cover opacity-70 group-hover:opacity-100 transition-opacity" />
+                        <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity bg-black/50">
+                            <button onclick="window.adminDeleteGalleryItem('${img._id}')"
+                                class="bg-red-600 text-white text-xs font-bold px-4 py-2 hover:bg-red-700 transition-colors">
+                                Delete
+                            </button>
+                        </div>
+                        <p class="absolute bottom-0 left-0 right-0 text-[10px] text-gray-400 bg-black/60 px-2 py-1 truncate">${img.alt}</p>
+                    </div>`;
+                }).join('');
+            } catch (err) { grid.innerHTML = `<div class="text-red-400 text-sm py-8 text-center col-span-full">Error: ${err.message}</div>`; }
+        }
+        window.adminLoadGallery = adminLoadGallery;
+    </script>
+
+</body>
+
+</html>

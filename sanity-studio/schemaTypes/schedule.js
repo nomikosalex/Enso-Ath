@@ -1,0 +1,1 @@
+export default { name: 'schedule', title: 'Schedule', type: 'document', fields: [{ name: 'day', type: 'string', title: 'Day' }, { name: 'class_name', type: 'string', title: 'Class Name' }, { name: 'start_time', type: 'string', title: 'Start Time' }, { name: 'end_time', type: 'string', title: 'End Time' }, { name: 'dayIndex', type: 'number', title: 'Day Index' }] }

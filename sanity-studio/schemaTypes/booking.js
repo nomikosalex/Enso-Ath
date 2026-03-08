@@ -1,0 +1,1 @@
+export default { name: 'booking', title: 'Booking', type: 'document', fields: [{ name: 'name', type: 'string', title: 'Name' }, { name: 'phone', type: 'string', title: 'Phone' }, { name: 'date', type: 'date', title: 'Date' }, { name: 'timeslot', type: 'string', title: 'Timeslot' }] }

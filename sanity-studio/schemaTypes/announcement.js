@@ -1,0 +1,1 @@
+export default { name: 'announcement', title: 'Announcement', type: 'document', fields: [{ name: 'title', type: 'string', title: 'Title' }, { name: 'description', type: 'text', title: 'Description' }, { name: 'date', type: 'date', title: 'Date' }] }

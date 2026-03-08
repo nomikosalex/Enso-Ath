@@ -1,0 +1,1 @@
+export default { name: 'availability', title: 'Availability', type: 'document', fields: [{ name: 'dayOfWeek', type: 'string', title: 'Day of Week' }, { name: 'slots', type: 'array', title: 'Available Time Slots', of: [{ type: 'string' }] }] }
